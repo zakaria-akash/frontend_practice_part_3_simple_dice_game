@@ -1,0 +1,3 @@
+*.bak
+config.bat
+node_modules
